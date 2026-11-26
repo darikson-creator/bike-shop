@@ -55,17 +55,17 @@ Built a single-page executive report following company branding guidelines.
 ## 🛠️ Workflow (Images)
 
 ### Create Database (SSMS)
- ![image alt]()
+ ![image alt](https://github.com/darikson-creator/bike-shop/blob/c828df48153b6708107fee83c83a6aca27b8f504/1.%20Create%20Database.png)
  
 ### Query Tables
- ![image alt]()
+ ![image alt](https://github.com/darikson-creator/bike-shop/blob/c828df48153b6708107fee83c83a6aca27b8f504/2.%20Query%20Tables.png)
  
 ### Power Query
- ![image alt]()
+ ![image alt](https://github.com/darikson-creator/bike-shop/blob/c828df48153b6708107fee83c83a6aca27b8f504/3.%20Power%20Query.png)
  
 ### Visualizing Metrics
- ![image alt]()
+ ![image alt](https://github.com/darikson-creator/bike-shop/blob/c828df48153b6708107fee83c83a6aca27b8f504/4.%20Visualizing%20Metrics.png)
  
 ### PBI Report
-![image alt]()
+![image alt](https://github.com/darikson-creator/bike-shop/blob/c828df48153b6708107fee83c83a6aca27b8f504/5.%20Report.png)
 
